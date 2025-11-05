@@ -1,0 +1,10 @@
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet Generator Task.csproj.AssemblyReference.cache
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet_Generator_Task.Form1.resources
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet_Generator_Task.Properties.Resources.resources
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet Generator Task.csproj.GenerateResource.cache
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet Generator Task.csproj.CoreCompileInputs.cache
+D:\Alphabet Generator Task\Alphabet Generator Task\bin\Debug\Alphabet Generator Task.exe.config
+D:\Alphabet Generator Task\Alphabet Generator Task\bin\Debug\Alphabet Generator Task.exe
+D:\Alphabet Generator Task\Alphabet Generator Task\bin\Debug\Alphabet Generator Task.pdb
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet Generator Task.exe
+D:\Alphabet Generator Task\Alphabet Generator Task\obj\Debug\Alphabet Generator Task.pdb
